@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Buon Natale, Paolo — Milano Noir</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Special+Elite&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/index.css">
+</head>
+<body>
+    <div class="rain" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- HERO -->
+    <header class="hero">
+        <svg class="skyline" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+            <defs>
+                <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#f3d9a0" stop-opacity=".55"/>
+                    <stop offset="1" stop-color="#f3d9a0" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#0b0c10" stop-opacity="0"/>
+                    <stop offset="1" stop-color="#0b0c10"/>
+                </linearGradient>
+            </defs>
+            <circle cx="880" cy="110" r="170" fill="url(#moon)"/>
+            <!-- palazzi lontani -->
+            <path fill="#16181f" d="M0 420V250h70v-40h50v60h60v-90h40v70h80v-30h60v50h90v-70h50v90h700v180z"/>
+            <!-- Torre Velasca -->
+            <path fill="#111319" d="M930 420V190h-14v-60h88v60h-14v230z"/>
+            <!-- Duomo -->
+            <g fill="#0d0e13">
+                <path d="M330 420V260l40-26 30 14 40-40 40-58 40 58 40 40 30-14 40 26v160z"/>
+                <path d="M478 150l2-70 2 70zM372 234l2-52 2 52zM402 246l2-46 2 46zM440 208l2-58 2 58zM518 208l2-58 2 58zM556 246l2-46 2 46zM586 234l2-52 2 52zM345 250l2-40 2 40zM613 250l2-40 2 40z" stroke="#0d0e13" stroke-width="5"/>
+            </g>
+            <!-- lampione -->
+            <g>
+                <rect x="170" y="210" width="5" height="210" fill="#0a0a0d"/>
+                <path d="M172 212c0-22 34-22 34-4" stroke="#0a0a0d" stroke-width="5" fill="none"/>
+                <circle class="lamp" cx="206" cy="214" r="9" fill="#f6c15b"/>
+                <path class="cone" d="M206 220L120 420h200z" fill="#f6c15b" opacity=".09"/>
+            </g>
+            <!-- figura con cappello -->
+            <g fill="#050506" transform="translate(236 318)">
+                <ellipse cx="14" cy="6" rx="17" ry="3.5"/>
+                <rect x="6" y="-6" width="16" height="12" rx="3"/>
+                <circle cx="14" cy="13" r="7"/>
+                <path d="M1 22h26l6 68H-5z"/>
+                <rect x="6" y="88" width="6" height="14"/><rect x="16" y="88" width="6" height="14"/>
+            </g>
+            <rect x="0" y="300" width="1200" height="120" fill="url(#fog)"/>
+        </svg>
+
+        <div class="hero-text">
+            <p class="kicker">Natale 2026 · Fascicolo n.&nbsp;25/12</p>
+            <h1>Milano<br><em>Noir</em></h1>
+            <p class="dedica">Per <strong>Paolo</strong>.<br>Le tue storie le hai sempre raccontate a voce.<br>Da oggi puoi anche <span class="amber">girarle</span>.</p>
+            <a class="button" href="#regalo">Apri il fascicolo</a>
+        </div>
+        <a class="scroll-indicator" href="#regalo" aria-label="Scorri"><span>Scorri</span><div class="arrow-down"></div></a>
+    </header>
+
+    <!-- IL REGALO -->
+    <section id="regalo" class="section reveal">
+        <p class="stamp">Riservato</p>
+        <h2>Il regalo</h2>
+        <div class="ticket">
+            <div class="ticket-main">
+                <p class="ticket-label">Buono valido per</p>
+                <p class="ticket-title">1 mese di Artlist<br><span class="amber">AI Starter</span></p>
+                <p class="ticket-sub">Uno studio di produzione AI completo: video, immagini, voce narrante e musica, tutto nello stesso posto.</p>
+            </div>
+            <div class="ticket-stub">
+                <span class="big">16.500</span>
+                <span>crediti AI<br>per un mese</span>
+            </div>
+        </div>
+        <p class="lead">In pratica: scrivi la scena come la racconteresti tu, e la città appare. Nebbia, tram, portici bagnati, un uomo che non doveva essere lì.</p>
+    </section>
+
+    <!-- COSA INCLUDE -->
+    <section class="section reveal">
+        <h2>Cosa c'è dentro</h2>
+        <p class="lead">Con i 16.500 crediti del piano AI Starter, secondo Artlist puoi creare:</p>
+        <div class="stats">
+            <div class="stat"><span class="num">103</span><span class="lbl">video AI<br><small>fino a</small></span></div>
+            <div class="stat"><span class="num">1.650</span><span class="lbl">immagini AI<br><small>fino a</small></span></div>
+            <div class="stat"><span class="num">3 h</span><span class="lbl">voce narrante AI<br><small>fino a</small></span></div>
+            <div class="stat"><span class="num">110</span><span class="lbl">brani musicali AI<br><small>fino a</small></span></div>
+        </div>
+        <ul class="features">
+            <li><strong>Oltre 100 modelli AI</strong> per video, immagini, voce e musica: i crediti valgono per tutti.</li>
+            <li><strong>Artlist Studio</strong>: l'ambiente dove costruisci la storia scena per scena, con personaggi e luoghi coerenti.</li>
+            <li><strong>Image Editor</strong> e <strong>più di 70 preset AI</strong>: per ritoccare un fotogramma o dare a tutto lo stesso look da pellicola.</li>
+            <li><strong>Voiceover AI</strong>: la voce roca del narratore, quando la tua ha bisogno di una pausa.</li>
+            <li><strong>Licenza commerciale</strong>: quello che crei lo puoi pubblicare, anche su canali monetizzati.</li>
+        </ul>
+        <p class="note">I «fino a» sono le stime di Artlist: il numero reale dipende dal modello scelto e dalla durata delle clip (i modelli video più realistici consumano più crediti). I crediti non usati non passano al mese successivo: usali tutti.</p>
+    </section>
+
+    <!-- ESEMPI -->
+    <section class="section wide reveal">
+        <h2>Sei scene per cominciare</h2>
+        <p class="lead">Idee di inquadrature per le tue storie, con il prompt già pronto da incollare. Le illustrazioni qui sotto sono bozzetti: il video vero lo giri tu.</p>
+
+        <div class="scenes">
+            <article class="scene">
+                <div class="frame f-duomo"><span class="slate">SCENA 1 · EST. NOTTE</span></div>
+                <h3>Piazza del Duomo, ore 4:10</h3>
+                <p class="vo">«A quell'ora la piazza appartiene ai piccioni e a chi ha qualcosa da nascondere.»</p>
+                <p class="prompt" data-copy>Video realistico, stile film noir in bianco e nero, pellicola 35mm con grana. Piazza del Duomo a Milano deserta di notte, nebbia fitta, pavé bagnato che riflette i lampioni. Un uomo con cappotto lungo e cappello attraversa la piazza di spalle. Carrellata lenta in avanti, luce contrastata, atmosfera anni Cinquanta.</p>
+            </article>
+
+            <article class="scene">
+                <div class="frame f-tram"><span class="slate">SCENA 2 · EST. PIOGGIA</span></div>
+                <h3>L'ultimo tram per Porta Genova</h3>
+                <p class="vo">«Il 2 passò vuoto. O quasi.»</p>
+                <p class="prompt" data-copy>Video realistico, noir cinematografico. Un vecchio tram milanese giallo scivola su binari lucidi di pioggia in una via stretta di notte. Dal finestrino appannato si intravede una sola sagoma seduta. Fari che tagliano la pioggia, insegne al neon riflesse nelle pozzanghere. Camera fissa ad altezza strada, il tram passa e scompare nella nebbia.</p>
+            </article>
+
+            <article class="scene">
+                <div class="frame f-navigli"><span class="slate">SCENA 3 · EST. ALBA</span></div>
+                <h3>Naviglio Grande, acqua ferma</h3>
+                <p class="vo">«Il Naviglio restituisce tutto. Prima o poi.»</p>
+                <p class="prompt" data-copy>Video realistico, toni freddi desaturati, stile noir. Naviglio Grande a Milano all'alba, foschia sull'acqua immobile, un ponticello in ferro, lampioni ancora accesi che si riflettono nel canale. Un cappello galleggia lentamente verso la camera. Inquadratura bassa a pelo d'acqua, movimento impercettibile.</p>
+            </article>
+
+            <article class="scene">
+                <div class="frame f-galleria"><span class="slate">SCENA 4 · INT. NOTTE</span></div>
+                <h3>Galleria, passi che non sono i tuoi</h3>
+                <p class="vo">«In Galleria l'eco arriva sempre un secondo dopo. Quella sera arrivò prima.»</p>
+                <p class="prompt" data-copy>Video realistico, film noir ad alto contrasto. Galleria Vittorio Emanuele II a Milano vuota di notte, pavimento a mosaico lucido, grande cupola di vetro e ferro. Una donna con trench e tacchi cammina veloce guardandosi alle spalle; in fondo, una lunga ombra maschile si allunga sul pavimento. Camera a mano che la segue da dietro, profondità di campo ridotta.</p>
+            </article>
+
+            <article class="scene">
+                <div class="frame f-ringhiera"><span class="slate">SCENA 5 · EST. SERA</span></div>
+                <h3>Casa di ringhiera, terzo piano</h3>
+                <p class="vo">«Una sola finestra accesa. Era quella sbagliata.»</p>
+                <p class="prompt" data-copy>Video realistico, noir, luce calda contro ombre profonde. Cortile interno di una vecchia casa di ringhiera milanese di sera, ballatoi in ferro, panni stesi, pioggia sottile. Una sola finestra illuminata al terzo piano: dietro la tenda, due sagome discutono. Lenta panoramica verticale dal cortile fino alla finestra.</p>
+            </article>
+
+            <article class="scene">
+                <div class="frame f-bar"><span class="slate">SCENA 6 · INT. NOTTE</span></div>
+                <h3>Il bar che non chiude mai</h3>
+                <p class="vo">«Ordinai un Campari. Lui ordinò il silenzio.»</p>
+                <p class="prompt" data-copy>Video realistico, noir a colori spenti con accenti rossi. Interno di un vecchio bar milanese anni Sessanta, bancone in zinco, bottiglie in controluce, fumo di sigaretta nell'aria. Primo piano di un bicchiere di bitter rosso con ghiaccio; sullo sfondo sfocato un uomo con cappello entra dalla porta a vetri mentre fuori piove. Messa a fuoco che passa dal bicchiere all'uomo.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- COME SI FA -->
+    <section class="section reveal">
+        <h2>Dal racconto al film, in quattro mosse</h2>
+        <ol class="steps">
+            <li><span>1</span><div><strong>L'immagine.</strong> Genera il fotogramma chiave della scena: il luogo, la luce, il personaggio. Rifallo finché non è <em>la tua</em> Milano.</div></li>
+            <li><span>2</span><div><strong>Il movimento.</strong> Trasforma quell'immagine in una clip video: la nebbia si muove, il tram passa, l'uomo si volta.</div></li>
+            <li><span>3</span><div><strong>La voce.</strong> Registra la tua narrazione, oppure falla leggere a una voce AI: bassa, lenta, stanca il giusto.</div></li>
+            <li><span>4</span><div><strong>La musica.</strong> Un contrabbasso, una tromba con la sordina, la pioggia. Generala su misura e monta tutto.</div></li>
+        </ol>
+        <p class="lead tip">Consiglio del regista: parti dalle immagini (costano pochi crediti) e trasforma in video solo le inquadrature che ti convincono davvero.</p>
+    </section>
+
+    <!-- FINALE -->
+    <footer class="section finale reveal">
+        <p class="typewriter">La città è pronta, il narratore pure.<br>Manca solo «Azione».</p>
+        <h2>Buon Natale, Paolo.</h2>
+        <p class="firma">— tuo fratello Alfredo</p>
+        <a class="button" href="https://artlist.io/" target="_blank" rel="noopener">Vai su Artlist</a>
+        <p class="note">Dettagli del piano AI Starter su <a href="https://artlist.io/page/pricing" target="_blank" rel="noopener">artlist.io/page/pricing</a>. Pagina non affiliata ad Artlist.</p>
+    </footer>
+
+    <script src="assets/js/index.js"></script>
+</body>
+</html>
