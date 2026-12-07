@@ -64,7 +64,7 @@ a { color: var(--amber); }
     justify-content: center;
     text-align: center;
     overflow: hidden;
-    background: radial-gradient(ellipse at 70% 20%, #23262f 0, var(--bg) 60%);
+    background: linear-gradient(to bottom, var(--bg) 0, #1a1d25 45%, #3a3f4c 88%, var(--bg) 100%);
 }
 
 .skyline {
