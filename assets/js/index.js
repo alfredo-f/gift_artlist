@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
       });
     });
-    document.querySelectorAll('.frame, .hero').forEach(function (el) { playObserver.observe(el); });
+    document.querySelectorAll('.frame, .stat, .hero').forEach(function (el) { playObserver.observe(el); });
   } else {
     reveals.forEach(function (el) { el.classList.add('active'); });
     scenes.forEach(function (el) { el.classList.add('active'); });
