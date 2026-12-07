@@ -72,6 +72,17 @@ document.addEventListener('DOMContentLoaded', function () {
     scenes.forEach(function (el) { sceneObserver.observe(el); });
 
     // I movimenti di macchina e la pioggia girano solo quando sono in campo
+    // Le clip partono in campo e si fermano fuori; con "riduci movimento" resta la fotografia
+    function roll(video, on) {
+      if (!video || reduced) return;
+      if (!on) { video.pause(); return; }
+      const p = video.play();
+      if (p && p.catch) p.catch(function () {});
+    }
+    document.querySelectorAll('.hero-photo video, .frame video').forEach(function (video) {
+      video.addEventListener('playing', function () { video.classList.add('on'); }, { once: true });
+    });
+
     const playObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.target.classList.contains('hero')) {
@@ -79,6 +90,7 @@ document.addEventListener('DOMContentLoaded', function () {
         } else {
           entry.target.classList.toggle('playing', entry.isIntersecting);
         }
+        roll(entry.target.querySelector('video'), entry.isIntersecting);
       });
     });
     document.querySelectorAll('.frame, .stat, .hero').forEach(function (el) { playObserver.observe(el); });

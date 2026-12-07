@@ -93,6 +93,21 @@ a { color: var(--amber); text-underline-offset: .2em; }
     animation: heroIn 1.6s ease-out backwards, heroPush 40s 1.6s ease-in-out infinite alternate;
 }
 
+/* la clip si accende sopra la fotografia appena parte */
+.hero-photo video, .frame video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity .9s ease;
+    pointer-events: none;
+}
+
+.hero-photo video { object-position: 70% 40%; }
+.hero-photo video.on, .frame video.on { opacity: 1; }
+
 /* velo: tiene leggibile il titolo e scioglie la foto nel fondo pagina */
 .hero-photo::after {
     content: '';
@@ -700,7 +715,13 @@ h2 {
     animation: camera 16s ease-in-out infinite alternate paused;
 }
 
-.frame.playing::before { animation-play-state: running; }
+/* la clip segue lo stesso movimento di macchina della fotografia */
+.frame video {
+    transform-origin: var(--o, 50% 60%);
+    animation: camera 16s ease-in-out infinite alternate paused;
+}
+
+.frame.playing::before, .frame.playing video { animation-play-state: running; }
 
 @keyframes camera {
     from { transform: none; }
@@ -880,7 +901,7 @@ h2 {
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .rain, .fog, .hero-photo, .arrow-down, .frame::before, .stat::before { animation: none; }
+    .rain, .fog, .hero-photo, .arrow-down, .frame::before, .frame video, .stat::before { animation: none; }
     h1 .t-milano, h1 em { animation: fadeIn .8s .2s backwards; }
     .hero-meta, .dedica, .hero .button { animation-delay: .5s; }
     .js .reveal > h2,
