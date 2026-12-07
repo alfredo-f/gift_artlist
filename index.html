@@ -17,46 +17,7 @@
 
     <!-- HERO -->
     <header class="hero">
-        <svg class="skyline" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-            <defs>
-                <radialGradient id="moon" cx="50%" cy="50%" r="50%">
-                    <stop offset="0" stop-color="#f3d9a0" stop-opacity=".55"/>
-                    <stop offset="1" stop-color="#f3d9a0" stop-opacity="0"/>
-                </radialGradient>
-                <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#0b0c10" stop-opacity="0"/>
-                    <stop offset="1" stop-color="#0b0c10"/>
-                </linearGradient>
-            </defs>
-            <circle cx="480" cy="170" r="230" fill="url(#moon)"/>
-            <!-- palazzi lontani -->
-            <path fill="#252933" d="M0 420V250h70v-40h50v60h60v-90h40v70h80v-30h60v50h90v-70h50v90h700v180z"/>
-            <!-- Torre Velasca -->
-            <path fill="#171a21" d="M930 420V190h-14v-60h88v60h-14v230z"/>
-            <!-- Duomo -->
-            <g fill="#07080a">
-                <path d="M330 420V260l40-26 30 14 40-40 40-58 40 58 40 40 30-14 40 26v160z"/>
-                <path d="M478 150l2-70 2 70zM372 234l2-52 2 52zM402 246l2-46 2 46zM440 208l2-58 2 58zM518 208l2-58 2 58zM556 246l2-46 2 46zM586 234l2-52 2 52zM345 250l2-40 2 40zM613 250l2-40 2 40z" stroke="#07080a" stroke-width="5"/>
-            </g>
-            <!-- lampione -->
-            <g>
-                <rect x="170" y="210" width="5" height="210" fill="#0a0a0d"/>
-                <path d="M172 212c0-22 34-22 34-4" stroke="#0a0a0d" stroke-width="5" fill="none"/>
-                <circle class="lamp" cx="206" cy="214" r="9" fill="#f6c15b"/>
-                <path class="cone" d="M206 220L120 420h200z" fill="#f6c15b" opacity=".09"/>
-            </g>
-            <!-- figura con cappello -->
-            <g fill="#050506" transform="translate(236 318)">
-                <ellipse cx="14" cy="6" rx="17" ry="3.5"/>
-                <rect x="6" y="-6" width="16" height="12" rx="3"/>
-                <circle cx="14" cy="13" r="7"/>
-                <path d="M1 22h26l6 68H-5z"/>
-                <rect x="6" y="88" width="6" height="14"/><rect x="16" y="88" width="6" height="14"/>
-            </g>
-            <!-- una sola finestra accesa -->
-            <rect class="window" x="951" y="232" width="9" height="12" fill="#f6c15b" opacity=".85"/>
-            <rect x="0" y="350" width="1200" height="70" fill="url(#fog)"/>
-        </svg>
+        <div class="hero-photo" aria-hidden="true"></div>
         <div class="fog" aria-hidden="true"></div>
 
         <p class="hero-meta"><span>Fascicolo n.&nbsp;25/12</span><span>Natale 2026</span></p>
@@ -110,46 +71,46 @@
     <!-- ESEMPI -->
     <section class="section wide reveal">
         <h2>Sei scene per cominciare</h2>
-        <p class="lead">Idee di inquadrature per le tue storie, con il prompt già pronto da incollare. Le illustrazioni qui sotto sono bozzetti: il video vero lo giri tu.</p>
+        <p class="lead">Idee di inquadrature per le tue storie, con il prompt già pronto da incollare. Le fotografie qui sotto sono solo riferimenti: il video vero lo giri tu.</p>
 
         <div class="scenes">
             <article class="scene">
-                <div class="frame f-duomo"><span class="slate">SCENA 1 · EST. NOTTE</span></div>
+                <div class="frame f-duomo" role="img" aria-label="Piazza del Duomo di notte, il selciato bagnato riflette le luci"><span class="slate">SCENA 1 · EST. NOTTE</span></div>
                 <h3>Piazza del Duomo, ore 4:10</h3>
                 <p class="vo">«A quell'ora la piazza appartiene ai piccioni e a chi ha qualcosa da nascondere.»</p>
                 <p class="prompt" data-copy role="button" tabindex="0">Video realistico, stile film noir in bianco e nero, pellicola 35mm con grana. Piazza del Duomo a Milano deserta di notte, nebbia fitta, pavé bagnato che riflette i lampioni. Un uomo con cappotto lungo e cappello attraversa la piazza di spalle. Carrellata lenta in avanti, luce contrastata, atmosfera anni Cinquanta.</p>
             </article>
 
             <article class="scene">
-                <div class="frame f-tram"><span class="slate">SCENA 2 · EST. PIOGGIA</span></div>
+                <div class="frame f-tram" role="img" aria-label="Un vecchio tram milanese fermo in una via buia"><span class="slate">SCENA 2 · EST. PIOGGIA</span></div>
                 <h3>L'ultimo tram per Porta Genova</h3>
                 <p class="vo">«Il 2 passò vuoto. O quasi.»</p>
                 <p class="prompt" data-copy role="button" tabindex="0">Video realistico, noir cinematografico. Un vecchio tram milanese giallo scivola su binari lucidi di pioggia in una via stretta di notte. Dal finestrino appannato si intravede una sola sagoma seduta. Fari che tagliano la pioggia, insegne al neon riflesse nelle pozzanghere. Camera fissa ad altezza strada, il tram passa e scompare nella nebbia.</p>
             </article>
 
             <article class="scene">
-                <div class="frame f-navigli"><span class="slate">SCENA 3 · EST. ALBA</span></div>
+                <div class="frame f-navigli" role="img" aria-label="Il Naviglio nella nebbia, lampioni riflessi nell'acqua"><span class="slate">SCENA 3 · EST. ALBA</span></div>
                 <h3>Naviglio Grande, acqua ferma</h3>
                 <p class="vo">«Il Naviglio restituisce tutto. Prima o poi.»</p>
                 <p class="prompt" data-copy role="button" tabindex="0">Video realistico, toni freddi desaturati, stile noir. Naviglio Grande a Milano all'alba, foschia sull'acqua immobile, un ponticello in ferro, lampioni ancora accesi che si riflettono nel canale. Un cappello galleggia lentamente verso la camera. Inquadratura bassa a pelo d'acqua, movimento impercettibile.</p>
             </article>
 
             <article class="scene">
-                <div class="frame f-galleria"><span class="slate">SCENA 4 · INT. NOTTE</span></div>
+                <div class="frame f-galleria" role="img" aria-label="La Galleria Vittorio Emanuele II quasi deserta di notte"><span class="slate">SCENA 4 · INT. NOTTE</span></div>
                 <h3>Galleria, passi che non sono i tuoi</h3>
                 <p class="vo">«In Galleria l'eco arriva sempre un secondo dopo. Quella sera arrivò prima.»</p>
                 <p class="prompt" data-copy role="button" tabindex="0">Video realistico, film noir ad alto contrasto. Galleria Vittorio Emanuele II a Milano vuota di notte, pavimento a mosaico lucido, grande cupola di vetro e ferro. Una donna con trench e tacchi cammina veloce guardandosi alle spalle; in fondo, una lunga ombra maschile si allunga sul pavimento. Camera a mano che la segue da dietro, profondità di campo ridotta.</p>
             </article>
 
             <article class="scene">
-                <div class="frame f-ringhiera"><span class="slate">SCENA 5 · EST. SERA</span></div>
+                <div class="frame f-ringhiera" role="img" aria-label="Cortile di una casa di ringhiera al buio, una sola finestra accesa"><span class="slate">SCENA 5 · EST. SERA</span></div>
                 <h3>Casa di ringhiera, terzo piano</h3>
                 <p class="vo">«Una sola finestra accesa. Era quella sbagliata.»</p>
                 <p class="prompt" data-copy role="button" tabindex="0">Video realistico, noir, luce calda contro ombre profonde. Cortile interno di una vecchia casa di ringhiera milanese di sera, ballatoi in ferro, panni stesi, pioggia sottile. Una sola finestra illuminata al terzo piano: dietro la tenda, due sagome discutono. Lenta panoramica verticale dal cortile fino alla finestra.</p>
             </article>
 
             <article class="scene">
-                <div class="frame f-bar"><span class="slate">SCENA 6 · INT. NOTTE</span></div>
+                <div class="frame f-bar" role="img" aria-label="Un bicchiere di bitter rosso con ghiaccio su un bancone scuro"><span class="slate">SCENA 6 · INT. NOTTE</span></div>
                 <h3>Il bar che non chiude mai</h3>
                 <p class="vo">«Ordinai un Campari. Lui ordinò il silenzio.»</p>
                 <p class="prompt" data-copy role="button" tabindex="0">Video realistico, noir a colori spenti con accenti rossi. Interno di un vecchio bar milanese anni Sessanta, bancone in zinco, bottiglie in controluce, fumo di sigaretta nell'aria. Primo piano di un bicchiere di bitter rosso con ghiaccio; sullo sfondo sfocato un uomo con cappello entra dalla porta a vetri mentre fuori piove. Messa a fuoco che passa dal bicchiere all'uomo.</p>
@@ -176,6 +137,7 @@
         <p class="firma">— tuo fratello Alfredo</p>
         <a class="button" href="https://artlist.io/" target="_blank" rel="noopener">Vai su Artlist</a>
         <p class="note">Dettagli del piano AI Starter su <a href="https://artlist.io/page/pricing" target="_blank" rel="noopener">artlist.io/page/pricing</a>. Pagina non affiliata ad Artlist.</p>
+        <p class="note credits">Fotografie da Wikimedia Commons, ritagliate e virate in stile noir (nella scena 5 la notte e la finestra accesa sono aggiunte in post-produzione); le versioni modificate sono condivise con la stessa licenza degli originali. Piazza del Duomo (apertura): <a href="https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_2023-09-21_20-34-52_001.jpg" target="_blank" rel="noopener">FrancescoSchiraldi85</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>); Scena 1: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_by_night_(44602863405).jpg" target="_blank" rel="noopener">Takayuki Suzuki</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a>); Scena 2: <a href="https://commons.wikimedia.org/wiki/File:Milan_tram_by_night_(232520341).jpg" target="_blank" rel="noopener">LHOON</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a>); Scena 3: <a href="https://commons.wikimedia.org/wiki/File:Milano_-_navigli,_30.01.2009_2_(3241586610).jpg" target="_blank" rel="noopener">opethpainter</a> (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>); Scena 4: <a href="https://commons.wikimedia.org/wiki/File:Galleria_Vittorio_Emanuele_II_(by_night-1).jpg" target="_blank" rel="noopener">Hermes from mars</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>); Scena 5: <a href="https://commons.wikimedia.org/wiki/File:Casa_di_ringhiera_in_via_Salasco_29.jpg" target="_blank" rel="noopener">Saggittarius A</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>); Scena 6: <a href="https://commons.wikimedia.org/wiki/File:Negroni_served_in_Vancouver_BC.jpg" target="_blank" rel="noopener">Geoff Peters</a> (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>).</p>
     </footer>
 
     <script src="assets/js/index.js"></script>

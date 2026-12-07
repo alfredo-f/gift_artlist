@@ -84,37 +84,31 @@ a { color: var(--amber); text-underline-offset: .2em; }
     background: linear-gradient(to bottom, var(--bg) 0, #1a1d25 45%, #3a3f4c 88%, var(--bg) 100%);
 }
 
-.skyline {
+/* fotografia d'apertura: una lenta carrellata in avanti */
+.hero-photo {
     position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 68%;
-    overflow: visible;
+    inset: 0;
+    background: url("../img/hero.webp") 70% 40% / cover no-repeat;
+    transform-origin: 72% 55%;
+    animation: heroIn 1.6s ease-out backwards, heroPush 40s 1.6s ease-in-out infinite alternate;
 }
 
-.lamp { animation: lampOn .9s .2s backwards, flicker 5s 1.6s infinite; }
-.cone { opacity: .13; animation: coneOn .9s .2s backwards, flickerCone 5s 1.6s infinite; }
-.window { animation: lampOn .6s 1.1s backwards; }
-
-@keyframes lampOn {
-    0%, 30%, 45%, 62% { opacity: .08; }
-    38%, 55%, 100% { opacity: 1; }
+/* velo: tiene leggibile il titolo e scioglie la foto nel fondo pagina */
+.hero-photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 70% 55% at 50% 50%, rgba(11, 12, 16, .62), transparent 75%),
+        linear-gradient(to bottom, var(--bg) 0, rgba(11, 12, 16, .35) 22%, rgba(11, 12, 16, .15) 60%, var(--bg) 100%);
 }
 
-@keyframes coneOn {
-    0%, 30%, 45%, 62% { opacity: 0; }
-    38%, 55%, 100% { opacity: .13; }
+@keyframes heroIn {
+    from { opacity: 0; }
 }
 
-@keyframes flicker {
-    0%, 91%, 94%, 97%, 100% { opacity: 1; }
-    92%, 96% { opacity: .25; }
-}
-
-@keyframes flickerCone {
-    0%, 91%, 94%, 97%, 100% { opacity: .13; }
-    92%, 96% { opacity: .03; }
+@keyframes heroPush {
+    to { transform: scale(1.1); }
 }
 
 .fog {
@@ -140,8 +134,7 @@ a { color: var(--amber); text-underline-offset: .2em; }
 
 .hero.offscreen .rain,
 .hero.offscreen .fog,
-.hero.offscreen .lamp,
-.hero.offscreen .cone,
+.hero.offscreen .hero-photo,
 .hero.offscreen .arrow-down { animation-play-state: paused; }
 
 .hero-meta {
@@ -585,17 +578,18 @@ h2 {
 
 .prompt.copied::before { content: 'COPIATO ✓'; color: var(--amber); }
 
-/* Fotogrammi (bozzetti in CSS) */
+/* Fotogrammi */
 .frame {
     position: relative;
     aspect-ratio: 16 / 9;
     overflow: hidden;
     background-color: #111;
     background-repeat: no-repeat;
-    filter: contrast(1.1);
+    background-position: center;
+    background-size: cover;
 }
 
-/* il bozzetto vive su ::before, così la "macchina da presa" può muoversi */
+/* la fotografia vive su ::before, così la "macchina da presa" può muoversi */
 .frame::before {
     content: '';
     position: absolute;
@@ -612,12 +606,12 @@ h2 {
     to { transform: scale(1.14) translate(var(--tx, 0), var(--ty, 0)); }
 }
 
-.f-duomo { --o: 46% 62%; }
-.f-tram { --o: 38% 58%; --tx: 2%; }
-.f-navigli { --o: 52% 84%; }
-.f-galleria { --o: 50% 72%; }
-.f-ringhiera { --o: 66% 10%; --ty: 3%; }
-.f-bar { --o: 34% 66%; --tx: -2%; }
+.f-duomo { --o: 56% 40%; }
+.f-tram { --o: 30% 62%; --tx: 2%; }
+.f-navigli { --o: 50% 55%; }
+.f-galleria { --o: 50% 45%; }
+.f-ringhiera { --o: 34% 44%; }
+.f-bar { --o: 58% 50%; --tx: -2%; }
 
 /* mascherino: si apre quando la scena entra in campo */
 .frame::after {
@@ -654,64 +648,12 @@ h2 {
     opacity: .8;
 }
 
-.f-duomo {
-    background-image:
-        radial-gradient(circle at 78% 30%, rgba(240, 225, 190, .5) 0, transparent 22%),
-        linear-gradient(to top, rgba(200, 200, 210, .35), transparent 45%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath fill='%23090909' d='M60 180V110l22-14 16 8 22-22 22-32 22 32 22 22 16-8 22 14v70z'/%3E%3Cpath stroke='%23090909' stroke-width='3' d='M142 50V14M83 96V68M99 103V78M120 82V52M164 82V52M185 103V78M201 96V68'/%3E%3Cpath fill='%23000' d='M262 136h10l3 44h-16zM263 127h8v8h-8zM259 128h16v2h-16z'/%3E%3C/svg%3E"),
-        linear-gradient(#3b3d44, #1b1c20);
-    background-size: cover;
-}
-
-.f-tram {
-    background-image:
-        radial-gradient(circle at 30% 62%, rgba(255, 220, 130, .9) 0, transparent 7%),
-        radial-gradient(circle at 42% 62%, rgba(255, 220, 130, .9) 0, transparent 7%),
-        radial-gradient(ellipse at 36% 95%, rgba(246, 193, 91, .35) 0, transparent 40%),
-        repeating-linear-gradient(100deg, transparent 0 9px, rgba(255, 255, 255, .13) 9px 10px),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath fill='%230a0a0c' d='M0 0h70v180H0zM250 0h70v180h-70z'/%3E%3Cpath stroke='%23333' d='M0 40h320M160 40v30'/%3E%3Crect x='70' y='70' width='110' height='70' rx='8' fill='%23c9a227'/%3E%3Crect x='78' y='78' width='94' height='24' fill='%231a1a12'/%3E%3Ccircle cx='146' cy='92' r='5' fill='%23000'/%3E%3Cpath fill='%23000' d='M139 97h14v6h-14z'/%3E%3Cpath stroke='%23666' stroke-width='2' d='M40 180l60-38M210 180l-40-38'/%3E%3C/svg%3E"),
-        linear-gradient(#20242c, #0c0d10);
-    background-size: cover;
-}
-
-.f-navigli {
-    background-image:
-        radial-gradient(circle at 22% 38%, rgba(246, 193, 91, .9) 0, transparent 5%),
-        radial-gradient(circle at 80% 36%, rgba(246, 193, 91, .7) 0, transparent 4%),
-        radial-gradient(ellipse at 22% 80%, rgba(246, 193, 91, .3) 0, transparent 14%),
-        linear-gradient(to top, rgba(180, 195, 205, .3), transparent 60%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath fill='%230b0d10' d='M0 40h90v70H0zM230 34h90v76h-90z'/%3E%3Cpath fill='none' stroke='%230b0d10' stroke-width='6' d='M80 104q80-34 160 0'/%3E%3Cpath stroke='%230b0d10' stroke-width='2' d='M100 96v-12M130 88v-12M160 85v-12M190 88v-12M220 96v-12M84 92q76-32 152 0' fill='none'/%3E%3Cellipse cx='165' cy='150' rx='16' ry='3' fill='%23000'/%3E%3Crect x='157' y='141' width='16' height='9' rx='3' fill='%23000'/%3E%3C/svg%3E"),
-        linear-gradient(#55626b 0 58%, #1c252b 58%);
-    background-size: cover;
-}
-
-.f-galleria {
-    background-image:
-        radial-gradient(ellipse at 50% 20%, rgba(230, 225, 205, .55) 0, transparent 35%),
-        linear-gradient(to top, rgba(255, 255, 255, .12), transparent 30%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath fill='%23070707' d='M0 0h320v180H0zM95 180V80a65 65 0 01130 0v100z' fill-rule='evenodd'/%3E%3Cpath stroke='%23070707' stroke-width='2' fill='none' d='M160 15v165M125 25l-10 155M195 25l10 155M100 60h120M96 100h128'/%3E%3Cpath fill='%23000' d='M150 128h9l4 42h-17zM152 119h6v8h-6z'/%3E%3Cpath fill='%23000' opacity='.75' d='M178 180l22-50 6 2-12 48z'/%3E%3C/svg%3E"),
-        linear-gradient(#8a8678, #2a2925);
-    background-size: cover;
-}
-
-.f-ringhiera {
-    background-image:
-        linear-gradient(rgba(246, 193, 91, .95), rgba(246, 193, 91, .95)),
-        repeating-linear-gradient(100deg, transparent 0 11px, rgba(255, 255, 255, .1) 11px 12px),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cg stroke='%23000' stroke-width='3'%3E%3Cpath d='M0 62h320M0 112h320M0 162h320'/%3E%3C/g%3E%3Cg stroke='%23000' stroke-width='1'%3E%3Cpath d='M0 50h320M0 100h320M0 150h320'/%3E%3Cpath d='M10 50v12M30 50v12M50 50v12M70 50v12M90 50v12M110 50v12M130 50v12M150 50v12M170 50v12M190 50v12M210 50v12M230 50v12M250 50v12M270 50v12M290 50v12M310 50v12M10 100v12M30 100v12M50 100v12M70 100v12M90 100v12M110 100v12M130 100v12M150 100v12M170 100v12M190 100v12M210 100v12M230 100v12M250 100v12M270 100v12M290 100v12M310 100v12'/%3E%3C/g%3E%3Cg fill='%23050505'%3E%3Crect x='40' y='20' width='26' height='30'/%3E%3Crect x='120' y='20' width='26' height='30'/%3E%3Crect x='270' y='20' width='26' height='30'/%3E%3Crect x='40' y='70' width='26' height='30'/%3E%3Crect x='196' y='70' width='26' height='30'/%3E%3Crect x='270' y='70' width='26' height='30'/%3E%3Crect x='120' y='120' width='26' height='30'/%3E%3Crect x='196' y='120' width='26' height='30'/%3E%3C/g%3E%3Cpath fill='%23000' d='M201 50V34a4 4 0 018 0v16zM211 50V30a4 4 0 018 0v20z'/%3E%3C/svg%3E"),
-        linear-gradient(#2b2a2e, #121114);
-    background-size: 8.2% 17%, cover, cover, cover;
-    background-position: 65.5% 13.5%, 0 0, 0 0, 0 0;
-}
-
-.f-bar {
-    background-image:
-        radial-gradient(ellipse at 34% 70%, rgba(179, 38, 30, .55) 0, transparent 22%),
-        radial-gradient(ellipse at 80% 35%, rgba(200, 210, 220, .35) 0, transparent 30%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Crect y='138' width='320' height='42' fill='%23090808'/%3E%3Cpath fill='%23b3261e' d='M92 96h36l-5 42h-26z'/%3E%3Cpath fill='none' stroke='%23ddd' stroke-opacity='.6' d='M90 84h40l-6 54H96z'/%3E%3Crect x='100' y='100' width='10' height='10' fill='%23fff' opacity='.35'/%3E%3Cg fill='%23000' opacity='.8'%3E%3Cpath d='M246 70h20l5 68h-30z'/%3E%3Ccircle cx='256' cy='60' r='8'/%3E%3Cpath d='M242 54h28v3h-28zM248 44h16v10h-16z'/%3E%3C/g%3E%3Cpath stroke='%23000' stroke-width='3' fill='none' d='M222 20h68v118h-68z'/%3E%3Cg fill='%23000'%3E%3Cpath d='M20 30h6v40h-6zM36 22h7v48h-7zM54 34h6v36h-6zM14 70h56v4H14z'/%3E%3C/g%3E%3C/svg%3E"),
-        linear-gradient(100deg, #2a1c18, #15161a 60%, #2a2f36);
-    background-size: cover;
-}
+.f-duomo { background-image: url("../img/duomo.webp"); }
+.f-tram { background-image: url("../img/tram.webp"); }
+.f-navigli { background-image: url("../img/navigli.webp"); }
+.f-galleria { background-image: url("../img/galleria.webp"); }
+.f-ringhiera { background-image: url("../img/ringhiera.webp"); }
+.f-bar { background-image: url("../img/bar.webp"); }
 
 /* Passi */
 .steps {
@@ -820,7 +762,7 @@ h2 {
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .rain, .fog, .lamp, .cone, .window, .arrow-down, .frame::before { animation: none; }
+    .rain, .fog, .hero-photo, .arrow-down, .frame::before { animation: none; }
     h1 .t-milano, h1 em { animation: fadeIn .8s .2s backwards; }
     .hero-meta, .dedica, .hero .button { animation-delay: .5s; }
     .js .reveal > h2,
@@ -833,3 +775,5 @@ h2 {
     .js .finale.reveal.active > h2 { animation-delay: 0s; }
     .js .finale.reveal > .firma { transition-delay: .25s; }
 }
+
+.credits { margin-top: 28px; font-size: .72rem; line-height: 1.7; opacity: .8; }

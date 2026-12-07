@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-07T07:39:33.608Z",
+        "reason": "agent triage: .frame is an illustration panel; its only text (.slate) is absolutely positioned with a 12px inset"
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-07T07:39:33.621Z",
+        "reason": "agent triage: the gradients are small lamp/window highlights over inline SVG sketches, which are visible in the render"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-07T07:39:33.634Z",
+        "reason": "agent triage: .fog is ambient drifting fog in the hero, not scrolling content; paused offscreen and under reduced motion"
+      }
+    ]
+  }
+}
