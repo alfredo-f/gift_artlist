@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Special+Elite&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/index.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
     <div class="rain" aria-hidden="true"></div>
@@ -52,12 +53,16 @@
                 <path d="M1 22h26l6 68H-5z"/>
                 <rect x="6" y="88" width="6" height="14"/><rect x="16" y="88" width="6" height="14"/>
             </g>
+            <!-- una sola finestra accesa -->
+            <rect class="window" x="951" y="232" width="9" height="12" fill="#f6c15b" opacity=".85"/>
             <rect x="0" y="350" width="1200" height="70" fill="url(#fog)"/>
         </svg>
+        <div class="fog" aria-hidden="true"></div>
+
+        <p class="hero-meta"><span>Fascicolo n.&nbsp;25/12</span><span>Natale 2026</span></p>
 
         <div class="hero-text">
-            <p class="kicker">Natale 2026 · Fascicolo n.&nbsp;25/12</p>
-            <h1>Milano<br><em>Noir</em></h1>
+            <h1><span class="t-milano">Milano</span> <em>Noir</em></h1>
             <p class="dedica">Per <strong>Paolo</strong>.<br>Le tue storie le hai sempre raccontate a voce.<br>Da oggi puoi anche <span class="amber">girarle</span>.</p>
             <a class="button" href="#regalo">Apri il fascicolo</a>
         </div>
@@ -75,7 +80,7 @@
                 <p class="ticket-sub">Uno studio di produzione AI completo: video, immagini, voce narrante e musica, tutto nello stesso posto.</p>
             </div>
             <div class="ticket-stub">
-                <span class="big">16.500</span>
+                <span class="big" data-count>16.500</span>
                 <span>crediti AI<br>per un mese</span>
             </div>
         </div>
@@ -87,10 +92,10 @@
         <h2>Cosa c'è dentro</h2>
         <p class="lead">Con i 16.500 crediti del piano AI Starter, secondo Artlist puoi creare:</p>
         <div class="stats">
-            <div class="stat"><span class="num">103</span><span class="lbl">video AI<br><small>fino a</small></span></div>
-            <div class="stat"><span class="num">1.650</span><span class="lbl">immagini AI<br><small>fino a</small></span></div>
-            <div class="stat"><span class="num">3 h</span><span class="lbl">voce narrante AI<br><small>fino a</small></span></div>
-            <div class="stat"><span class="num">110</span><span class="lbl">brani musicali AI<br><small>fino a</small></span></div>
+            <div class="stat"><span class="num" data-count>103</span><span class="lbl">video AI<br><small>fino a</small></span></div>
+            <div class="stat"><span class="num" data-count>1.650</span><span class="lbl">immagini AI<br><small>fino a</small></span></div>
+            <div class="stat"><span class="num" data-count>3 h</span><span class="lbl">voce narrante AI<br><small>fino a</small></span></div>
+            <div class="stat"><span class="num" data-count>110</span><span class="lbl">brani musicali AI<br><small>fino a</small></span></div>
         </div>
         <ul class="features">
             <li><strong>Oltre 100 modelli AI</strong> per video, immagini, voce e musica: i crediti valgono per tutti.</li>
@@ -112,42 +117,42 @@
                 <div class="frame f-duomo"><span class="slate">SCENA 1 · EST. NOTTE</span></div>
                 <h3>Piazza del Duomo, ore 4:10</h3>
                 <p class="vo">«A quell'ora la piazza appartiene ai piccioni e a chi ha qualcosa da nascondere.»</p>
-                <p class="prompt" data-copy>Video realistico, stile film noir in bianco e nero, pellicola 35mm con grana. Piazza del Duomo a Milano deserta di notte, nebbia fitta, pavé bagnato che riflette i lampioni. Un uomo con cappotto lungo e cappello attraversa la piazza di spalle. Carrellata lenta in avanti, luce contrastata, atmosfera anni Cinquanta.</p>
+                <p class="prompt" data-copy role="button" tabindex="0">Video realistico, stile film noir in bianco e nero, pellicola 35mm con grana. Piazza del Duomo a Milano deserta di notte, nebbia fitta, pavé bagnato che riflette i lampioni. Un uomo con cappotto lungo e cappello attraversa la piazza di spalle. Carrellata lenta in avanti, luce contrastata, atmosfera anni Cinquanta.</p>
             </article>
 
             <article class="scene">
                 <div class="frame f-tram"><span class="slate">SCENA 2 · EST. PIOGGIA</span></div>
                 <h3>L'ultimo tram per Porta Genova</h3>
                 <p class="vo">«Il 2 passò vuoto. O quasi.»</p>
-                <p class="prompt" data-copy>Video realistico, noir cinematografico. Un vecchio tram milanese giallo scivola su binari lucidi di pioggia in una via stretta di notte. Dal finestrino appannato si intravede una sola sagoma seduta. Fari che tagliano la pioggia, insegne al neon riflesse nelle pozzanghere. Camera fissa ad altezza strada, il tram passa e scompare nella nebbia.</p>
+                <p class="prompt" data-copy role="button" tabindex="0">Video realistico, noir cinematografico. Un vecchio tram milanese giallo scivola su binari lucidi di pioggia in una via stretta di notte. Dal finestrino appannato si intravede una sola sagoma seduta. Fari che tagliano la pioggia, insegne al neon riflesse nelle pozzanghere. Camera fissa ad altezza strada, il tram passa e scompare nella nebbia.</p>
             </article>
 
             <article class="scene">
                 <div class="frame f-navigli"><span class="slate">SCENA 3 · EST. ALBA</span></div>
                 <h3>Naviglio Grande, acqua ferma</h3>
                 <p class="vo">«Il Naviglio restituisce tutto. Prima o poi.»</p>
-                <p class="prompt" data-copy>Video realistico, toni freddi desaturati, stile noir. Naviglio Grande a Milano all'alba, foschia sull'acqua immobile, un ponticello in ferro, lampioni ancora accesi che si riflettono nel canale. Un cappello galleggia lentamente verso la camera. Inquadratura bassa a pelo d'acqua, movimento impercettibile.</p>
+                <p class="prompt" data-copy role="button" tabindex="0">Video realistico, toni freddi desaturati, stile noir. Naviglio Grande a Milano all'alba, foschia sull'acqua immobile, un ponticello in ferro, lampioni ancora accesi che si riflettono nel canale. Un cappello galleggia lentamente verso la camera. Inquadratura bassa a pelo d'acqua, movimento impercettibile.</p>
             </article>
 
             <article class="scene">
                 <div class="frame f-galleria"><span class="slate">SCENA 4 · INT. NOTTE</span></div>
                 <h3>Galleria, passi che non sono i tuoi</h3>
                 <p class="vo">«In Galleria l'eco arriva sempre un secondo dopo. Quella sera arrivò prima.»</p>
-                <p class="prompt" data-copy>Video realistico, film noir ad alto contrasto. Galleria Vittorio Emanuele II a Milano vuota di notte, pavimento a mosaico lucido, grande cupola di vetro e ferro. Una donna con trench e tacchi cammina veloce guardandosi alle spalle; in fondo, una lunga ombra maschile si allunga sul pavimento. Camera a mano che la segue da dietro, profondità di campo ridotta.</p>
+                <p class="prompt" data-copy role="button" tabindex="0">Video realistico, film noir ad alto contrasto. Galleria Vittorio Emanuele II a Milano vuota di notte, pavimento a mosaico lucido, grande cupola di vetro e ferro. Una donna con trench e tacchi cammina veloce guardandosi alle spalle; in fondo, una lunga ombra maschile si allunga sul pavimento. Camera a mano che la segue da dietro, profondità di campo ridotta.</p>
             </article>
 
             <article class="scene">
                 <div class="frame f-ringhiera"><span class="slate">SCENA 5 · EST. SERA</span></div>
                 <h3>Casa di ringhiera, terzo piano</h3>
                 <p class="vo">«Una sola finestra accesa. Era quella sbagliata.»</p>
-                <p class="prompt" data-copy>Video realistico, noir, luce calda contro ombre profonde. Cortile interno di una vecchia casa di ringhiera milanese di sera, ballatoi in ferro, panni stesi, pioggia sottile. Una sola finestra illuminata al terzo piano: dietro la tenda, due sagome discutono. Lenta panoramica verticale dal cortile fino alla finestra.</p>
+                <p class="prompt" data-copy role="button" tabindex="0">Video realistico, noir, luce calda contro ombre profonde. Cortile interno di una vecchia casa di ringhiera milanese di sera, ballatoi in ferro, panni stesi, pioggia sottile. Una sola finestra illuminata al terzo piano: dietro la tenda, due sagome discutono. Lenta panoramica verticale dal cortile fino alla finestra.</p>
             </article>
 
             <article class="scene">
                 <div class="frame f-bar"><span class="slate">SCENA 6 · INT. NOTTE</span></div>
                 <h3>Il bar che non chiude mai</h3>
                 <p class="vo">«Ordinai un Campari. Lui ordinò il silenzio.»</p>
-                <p class="prompt" data-copy>Video realistico, noir a colori spenti con accenti rossi. Interno di un vecchio bar milanese anni Sessanta, bancone in zinco, bottiglie in controluce, fumo di sigaretta nell'aria. Primo piano di un bicchiere di bitter rosso con ghiaccio; sullo sfondo sfocato un uomo con cappello entra dalla porta a vetri mentre fuori piove. Messa a fuoco che passa dal bicchiere all'uomo.</p>
+                <p class="prompt" data-copy role="button" tabindex="0">Video realistico, noir a colori spenti con accenti rossi. Interno di un vecchio bar milanese anni Sessanta, bancone in zinco, bottiglie in controluce, fumo di sigaretta nell'aria. Primo piano di un bicchiere di bitter rosso con ghiaccio; sullo sfondo sfocato un uomo con cappello entra dalla porta a vetri mentre fuori piove. Messa a fuoco che passa dal bicchiere all'uomo.</p>
             </article>
         </div>
     </section>
